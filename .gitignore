@@ -1,0 +1,38 @@
+﻿# Build outputs
+**/build/
+**/android/app/build/
+**/ios/build/
+**/windows/build/
+**/linux/build/
+**/macos/build/
+
+# Large binary files
+*.lib
+*.so
+*.zip
+*.apk
+*.ipa
+
+# Firebase SDK downloads
+**/firebase_cpp_sdk*/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Dependencies
+node_modules/
